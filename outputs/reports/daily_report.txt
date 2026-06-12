@@ -1,0 +1,14 @@
+
+====================================
+AIR QUALITY REPORT
+====================================
+
+Timestamp: 2026-06-12 09:26:30
+MQ135: 313
+AQI: 200
+Temperature: 29.28
+Humidity: 70.48
+PM2.5: 174.55
+PM10: 327.33
+Category: Poor
+Alert: YES
